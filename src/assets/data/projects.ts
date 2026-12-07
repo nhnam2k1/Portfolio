@@ -27,6 +27,7 @@ export const projects: Project[] = [
       "Implemented CI/CD pipeline with Unit Tests, SonarQube analysis, and Trivy scanning to automate quality and security checks.",
     ],
     image: "/images/virtual-human.png",
+    repoUrl: "https://github.com/nhnam2k1/Virtual-Human---communication-management",
     demoUrl: "https://portfolio.drieam.app/s/GuxUr36X/dmYorrdMjiyMTrarj97K3tio",
   },
   {
@@ -49,6 +50,7 @@ export const projects: Project[] = [
       "Earned Advanced (4/4) in DevOps and Security by Design, and Proficient (3/4) in Cloud Native, Scalable Architectures, and Distributed Data.",
     ],
     image: "/images/chats-app.png",
+    repoUrl: "https://github.com/nhnam2k1/ChatsApp",
     demoUrl: "https://portfolio.drieam.app/s/GuxUr36X/nRQWULvBCeP9Ca5n5X9WmkWa",
   },
   {

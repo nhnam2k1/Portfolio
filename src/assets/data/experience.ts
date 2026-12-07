@@ -11,7 +11,7 @@ export const experience: Experience[] = [
     company: "NAB Innovation Centre Vietnam",
     role: "DevOps Engineer",
     location: "Ho Chi Minh City, Vietnam",
-    period: "Jul 2026 – Nov 2026",
+    period: "Jul 2026 – Dec 2026",
     bullets: [
       "Orchestrated Harness CI/CD pipelines for 30+ services, ensuring reliable patch deployment under strict organizational compliance frameworks (monitoring logs for error rates and checking available pods).",
       "Monitored live deployment health using OpenSearch and led end-to-end incident response (pre, canary, and post-release) to analyze production status and reduce mean-time-to-recovery.",
